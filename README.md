@@ -1,16 +1,27 @@
-name: Build StartPop APK
-on: [push, workflow_dispatch]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: '17' }
-      - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: '8.9' }
-      - run: unzip -o StartPop.zip -d src && cd src && gradle assembleDebug
-      - uses: actions/upload-artifact@v4
-        with:
-          name: StartPop-apk
-          path: src/app/build/outputs/apk/debug/*.apk
+<div dir="rtl" align="center">
+
+# ✨ Start ✨
+### همه‌چیز، فقط با یک لمس
+
+منوی شروعی شیشه‌ای و سبک که برنامه‌ها و ابزارهای محبوبتان را
+درست زیر انگشت شما می‌آورد.
+
+---
+
+🚀 **دسترسی سریع** به برنامه‌ها، سایت‌ها و مخاطبین
+
+🔦 **ابزارهای دم‌دست:** وای‌فای، بلوتوث، چراغ قوه و ولوم
+
+🔍 **جستجوی هوشمند** در گوشی و وب
+
+🎨 **پوسته‌های رنگارنگ** و شفافیت دلخواه
+
+🌍 **سه زبان:** فارسی، English، العربية
+
+---
+
+ساخته‌شده با ❤️ توسط **حسنی**
+
+📞 پشتیبانی: 09382049585
+
+</div>
